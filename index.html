@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Halal Run Cat</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <img src="assets/icon.png" alt="Halal Run Cat Logo" class="logo">
+    <div>
+      <h1>Halal Run Cat</h1>
+      <div class="subtitle">Endless runner — Have fun!</div>
+    </div>
+
+    <div class="hud" aria-hidden="true">
+      <div class="hud-item">Level: <span id="level">1</span></div>
+      <div class="hud-item">Coins: <span id="coins">0</span></div>
+    </div>
+
+    <!-- Bird position indicator (right side of header) -->
+    <div class="header-indicator" aria-hidden="true">
+      <div class="indicator-track">
+        <div id="header-bird" class="indicator-bird"></div>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <script src="game.js"></script>
+</body>
+</html>
